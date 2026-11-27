@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "brassophone",
+  "name": "Brassophone",
+  "parameters": [
+    {
+      "id": "start",
+      "label": "Start",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "sweep",
+      "label": "Sweep",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "vibrato",
+      "label": "Vibrato",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    }
+  ],
+  "presets": {
+    "Brass": {
+      "start": 0.35,
+      "sweep": 0.65,
+      "vibrato": 0,
+      "rate": 0.4
+    },
+    "Soft Horn": {
+      "start": 0.15,
+      "sweep": 0.3,
+      "vibrato": 0.22,
+      "rate": 0.42
+    },
+    "Bright": {
+      "start": 0.8,
+      "sweep": 0.15,
+      "vibrato": 0,
+      "rate": 0.4
+    },
+    "Flutter": {
+      "start": 0.3,
+      "sweep": 0.55,
+      "vibrato": 0.5,
+      "rate": 0.6
+    }
+  },
+  "resources": {
+    "voiceBytes": 28,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 268435456,
+    "display": {
+      "stateBytes": 8,
+      "stateAlignment": 4,
+      "paths": 0,
+      "points": 0,
+      "nodes": 63,
+      "texts": 0,
+      "palette": 1,
+      "affine": 1
+    }
+  }
+}

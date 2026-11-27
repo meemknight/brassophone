@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "sdk": "1.25",
+  "kind": "synth",
+  "description": "Brassophone",
+  "graphics": {
+    "grayscale": "panel.grayscale.svg.fragment"
+  }
+}
