@@ -1,0 +1,606 @@
+{
+  "source": "https://raw.githubusercontent.com/Hundekraft/op1-workshop/781fac30056c3266efab9995e775b99630ce86b2/variants/200000000000007ff/presets.zip",
+  "git_blob_sha1": "78cac782ecaa0abe41f037b21e94d65b2149b97a",
+  "presets": [
+    {
+      "adsr": [
+        10000,
+        10500,
+        28000,
+        4300,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": true,
+      "fx_params": [
+        16448,
+        15000,
+        2000,
+        10239,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "spring",
+      "knobs": [
+        26000,
+        12000,
+        6000,
+        8800,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "brass pad",
+      "octave": 1,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        6500,
+        8000,
+        26000,
+        7000,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": true,
+      "fx_params": [
+        14000,
+        13000,
+        3000,
+        9000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "spring",
+      "knobs": [
+        12000,
+        22000,
+        4000,
+        14190,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "brass section",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        64,
+        9000,
+        0,
+        13500,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        32767,
+        26000,
+        0,
+        0,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "brass stab",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        300,
+        7000,
+        27000,
+        10300,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        0,
+        16000,
+        3000,
+        14190,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "fanfare",
+      "octave": 1,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        7500,
+        8000,
+        32767,
+        7000,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": true,
+      "fx_params": [
+        7000,
+        12000,
+        5000,
+        9000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        32767,
+        0,
+        7000,
+        14800,
+        21248,
+        0,
+        0,
+        4600
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "flute",
+      "octave": 1,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        6000,
+        8000,
+        28000,
+        9800,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        10000,
+        20000,
+        20000,
+        30000,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "flutter horn",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        8500,
+        9000,
+        30000,
+        7000,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        32767,
+        32767,
+        9000,
+        13580,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "horn swell",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        7000,
+        8000,
+        32767,
+        9000,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": true,
+      "fx_params": [
+        8000,
+        14000,
+        8000,
+        12000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        16000,
+        12000,
+        20000,
+        8192,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "lazy lead",
+      "octave": 1,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        7000,
+        9000,
+        22000,
+        7500,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        22000,
+        8000,
+        5000,
+        12500,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "muted horn",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        3000,
+        6000,
+        32767,
+        13500,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        6000,
+        0,
+        0,
+        0,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "reed organ",
+      "octave": 0,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        64,
+        7800,
+        16400,
+        7500,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": true,
+      "fx_params": [
+        7000,
+        12000,
+        5000,
+        9000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        32767,
+        18000,
+        0,
+        0,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "soft keys",
+      "octave": 1,
+      "synth_version": 2,
+      "type": "brassophone"
+    },
+    {
+      "adsr": [
+        5500,
+        7500,
+        24000,
+        13500,
+        2048,
+        5568,
+        4000,
+        4000
+      ],
+      "fx_active": false,
+      "fx_params": [
+        8000,
+        8000,
+        8000,
+        8000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fx_type": "delay",
+      "knobs": [
+        30000,
+        14000,
+        0,
+        0,
+        21248,
+        0,
+        0,
+        0
+      ],
+      "lfo_active": false,
+      "lfo_params": [
+        16000,
+        0,
+        0,
+        16000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lfo_type": "tremolo",
+      "name": "tuba",
+      "octave": -1,
+      "synth_version": 2,
+      "type": "brassophone"
+    }
+  ]
+}

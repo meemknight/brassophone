@@ -48,7 +48,9 @@ Record the SDK commit and firmware used for each full pass.
 - [ ] Vibrato scales the balloon and Rate changes the spinner and balloon shake
 - [ ] Reduced motion freezes the spinner and balloon shake while controls still move the artwork
 - [ ] Playing a chord does not show incorrect individual pressed-key marks
-- [ ] Check the four factory presets and tune the M2 attack and release; the timbre sweep has its own fixed timing
+- [ ] Check all 12 named Hundekraft presets, the default and the three additional presets; each loads its own controls
+- [ ] Confirm each preset has pitch-bend range 0 and velocity sensitivity 0; other settings start at their defaults
+- [ ] Tune the M2 attack and release; the timbre sweep has its own fixed timing
 
 ## Parameter locks
 

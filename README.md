@@ -29,6 +29,27 @@ as the OP-1 original does; vibrato can continue through release. M2 still
 controls the OP-XY's normal amplitude envelope. This is an approximation, not
 a sample-exact port.
 
+## Presets
+
+The 12 Brassophone presets from the [Hundekraft preset pack](https://github.com/Hundekraft/op1-workshop/blob/781fac30056c3266efab9995e775b99630ce86b2/variants/200000000000007ff/presets.zip)
+are included: Brass Pad, Brass Section, Brass Stab, Fanfare, Flute, Flutter Horn,
+Horn Swell, Lazy Lead, Muted Horn, Reed Organ, Soft Keys and Tuba. Their four
+engine controls are translated from the OP-1 settings; Start is reversed to
+match this port's clockwise-brightens control. The OP-XY also includes the
+initial sound and the three additional Soft Horn, Bright and Flutter presets.
+All 16 appear in the browser and are installed as device presets.
+
+Each device preset uses the SDK's stock defaults for envelope, filter, effects,
+LFO, octave and other OP-XY settings, with pitch-bend range and velocity
+sensitivity set to zero. The original OP-1 presets' envelope, effects and
+octave are therefore not copied; together with the engine differences above,
+these presets will not sound identical to the OP-1 versions.
+
+The extracted source settings and their pinned pack revision are recorded in
+`upstream/hundekraft-brassophone.json`. Regenerate with
+`python generate_presets.py --sdk ../open-xy`; check the complete conversion
+with `python tests/check_presets.py ../open-xy`.
+
 ## Try it
 
 With Open-XY checked out as a sibling:
