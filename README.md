@@ -1,5 +1,9 @@
 # Brassophone for OP-XY
 
+> a brass horn that leans into each note
+
+[nvmsocool](https://github.com/nvmsocool) · [Original Hundekraft listing](https://hundekraft.github.io/op1-workshop/categories.js)
+
 An Open-XY synth port of **Brassophone**, created by nick (nvmsocool) for the
 original OP-1 and op1r. Original source: [nvmsocool/op1r-src-nvmsocool](https://github.com/nvmsocool/op1r-src-nvmsocool/tree/main/synth_sdk/plugins/brassophone).
 It is also available through the [Hundekraft workshop](https://hundekraft.github.io/op1-workshop/).
@@ -52,6 +56,88 @@ The extracted source settings and their pinned pack revision are recorded in
 `python generate_presets.py --sdk ../open-xy`; check the complete conversion
 with `python tests/check_presets.py ../open-xy`.
 
+## Hardware CPU measurements
+
+On an OP-XY running OS 1.2.1, one Brassophone voice used **3.839%** of the
+audio block budget with all four controls centered. The highest mean was
+**3.941%** and the highest single block reached **5.734%**.
+
+| Hardware run | Midpoint mean | Combined mean | Highest single block |
+| --- | ---: | ---: | ---: |
+| 1 | 3.839% | 3.943% | 5.724% |
+| 2 | 3.839% | 3.941% | 5.722% |
+| 3 | 3.839% | 3.941% | 5.734% |
+| SDK result | **3.839%** | **3.941%** | **5.734%** |
+
+The SDK takes the median of the three means for each setting and keeps
+the largest single block across all settings and runs. The combined test
+produced both the highest mean and the peak at Start 25%, Sweep 0%,
+Vibrato 0% and Rate 87.5%. Both exceed Open-XY's recommended 3.5% per voice.
+Among individual controls, Sweep at 0% with the others at their defaults
+had the highest mean at 3.890%.
+
+These three captures came from the multi-machine profiling build containing
+Brassophone commit `664e6446a01d64d854fcb261d03c65dbac376c7b`. Each
+`opxy-synth-c8-sweep-v1` run measured the midpoint, 36 individual settings
+and the combined setting. Each test held MIDI note 60 at velocity 127 for
+1,000 blocks and measured another 500 blocks after release. Percentages
+cover one voice including its oscillator and filter, relative to 580,352
+cycles per 64-sample block. They exclude graphics and do not predict
+total project CPU use or maximum polyphony.
+
+<details>
+<summary>Full OP-XY hardware report for all 38 settings</summary>
+
+| Setting | Mean block budget (median across captures) | Worst observed block |
+| --- | ---: | ---: |
+| midpoint (stock) | 3.839% | 5.646% |
+| Start 0.0% | 3.841% | 5.562% |
+| Start 12.5% | 3.830% | 5.594% |
+| Start 25.0% | 3.857% | 5.551% |
+| Start 37.5% | 3.830% | 5.559% |
+| Start 50.0% | 3.851% | 5.638% |
+| Start 62.5% | 3.827% | 5.534% |
+| Start 75.0% | 3.842% | 5.608% |
+| Start 87.5% | 3.827% | 5.533% |
+| Start 100.0% | 3.839% | 5.588% |
+| Sweep 0.0% | 3.890% | 5.657% |
+| Sweep 12.5% | 3.867% | 5.663% |
+| Sweep 25.0% | 3.841% | 5.663% |
+| Sweep 37.5% | 3.841% | 5.585% |
+| Sweep 50.0% | 3.836% | 5.602% |
+| Sweep 62.5% | 3.856% | 5.562% |
+| Sweep 75.0% | 3.824% | 5.579% |
+| Sweep 87.5% | 3.842% | 5.566% |
+| Sweep 100.0% | 3.828% | 5.582% |
+| Vibrato 0.0% | 3.856% | 5.678% |
+| Vibrato 12.5% | 3.830% | 5.545% |
+| Vibrato 25.0% | 3.854% | 5.592% |
+| Vibrato 37.5% | 3.830% | 5.595% |
+| Vibrato 50.0% | 3.853% | 5.585% |
+| Vibrato 62.5% | 3.830% | 5.545% |
+| Vibrato 75.0% | 3.853% | 5.553% |
+| Vibrato 87.5% | 3.830% | 5.565% |
+| Vibrato 100.0% | 3.854% | 5.563% |
+| Rate 0.0% | 3.822% | 5.548% |
+| Rate 12.5% | 3.851% | 5.603% |
+| Rate 25.0% | 3.830% | 5.530% |
+| Rate 37.5% | 3.854% | 5.579% |
+| Rate 50.0% | 3.833% | 5.583% |
+| Rate 62.5% | 3.859% | 5.649% |
+| Rate 75.0% | 3.838% | 5.557% |
+| Rate 87.5% | 3.867% | 5.548% |
+| Rate 100.0% | 3.847% | 5.606% |
+| Combined with Start 25.0%, Sweep 0.0%, Vibrato 0.0%, Rate 87.5% | 3.941% | 5.734% |
+
+[Measured source](https://github.com/meemknight/brassophone/commit/664e6446a01d64d854fcb261d03c65dbac376c7b)
+· [Open-XY profiling method](https://github.com/etcetc000/open-xy/blob/a77247ab0a5bfff934ecf32e180072799e126f76/docs/profiling.md)
+
+Firmware SHA-256 `a1a1b1efdb6fd939e29f4e2f0baa350ae036b75cba28f3c8fd82ecbc9075f83f`
+
+Compile report SHA-256 `cd5dfd66a46fe94a716451016cbb6bbca8e6a5db2acdc578afb42b5a0899bca4`
+
+</details>
+
 ## Try it
 
 Use [Open-XY SDK 2](https://github.com/etcetc000/open-xy/tree/a77247ab0a5bfff934ecf32e180072799e126f76)
@@ -66,7 +152,7 @@ python ../open-xy/tools/serve_harness.py --preview ../open-xy/local/brassophone-
 ```
 
 Use the compiler options documented in Open-XY's first-machine guide if needed.
-Hardware audio, visual behavior, performance and CPU use remain unverified. Run
+Audio, display and project compatibility still need a full device pass. Run
 [QA.md](QA.md) on a development firmware after a device test is authorized.
 
 ## License
