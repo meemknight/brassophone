@@ -79,8 +79,8 @@ Adjust that path if the user already has the SDK elsewhere.
    do not leave this as a suggested follow-up. A new machine revision needs a new measurement.
    For SDK 2 on staging change only `catalog/machines/brassophone.json`.
    Follow the target branch's catalog guide once SDK 2 is released.
-   Keep the OP-XY port maintainer in the catalog and credit nick (nvmsocool)
-   in the builder title and showcase description in machine.json.
+   Credit nick (nvmsocool) in the catalog byline and builder title.
+   Preserve the exact Hundekraft description in machine.json.
 
 Keep generated outputs outside this repository. Firmware, stock content and
 firmware-containing packages must stay outside every checkout, even ignored

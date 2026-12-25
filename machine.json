@@ -3,7 +3,7 @@
   "sdk": "^2.0",
   "kind": "synth",
   "title": "Brassophone (nvmsocool)",
-  "description": "Created by nick (nvmsocool) for the OP-1. This OP-XY port includes the original animated horn and all 12 Hundekraft presets.",
+  "description": "a brass horn that leans into each note",
   "graphics": {
     "grayscale": "panel.grayscale.svg.fragment"
   },

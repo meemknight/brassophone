@@ -36,8 +36,8 @@ template["engine"].update({"bendrange": 0, "velocity.sensitivity": 0})
 controls = ("start", "sweep", "vibrato", "rate")
 
 require(machine.id == "brassophone" and machine.name == "Brassophone", "Device identity changed")
-require("nvmsocool" in machine.title and "nick (nvmsocool)" in machine.description,
-        "Missing original creator on the builder or showcase card")
+require("nvmsocool" in machine.title and machine.description == "a brass horn that leans into each note",
+        "Builder credit or original Hundekraft description changed")
 require([(p["id"], p["slot"]) for p in definition["parameters"]] ==
         [(name, i) for i, name in enumerate(controls)], "Saved control order changed")
 

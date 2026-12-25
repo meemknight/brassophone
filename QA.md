@@ -123,7 +123,7 @@ Once the machine's catalog entry is merged and released (the beta site from `sta
 `main`; see [submitting a machine](https://github.com/etcetc000/open-xy/blob/staging/docs/catalog.md#submit-a-machine)):
 
 - [ ] The builder lists **Brassophone (nvmsocool)** as Community and shows **Brassophone** as its device name.
-- [ ] The public card credits **nick (nvmsocool)** in its description. Check the separate maintainer link.
+- [ ] The public card shows **by nvmsocool** and “a brass horn that leans into each note”. Check the source link.
 - [ ] A builder install includes all 16 files in `content/presets/brassophone/`. Load each one on the device.
 - [ ] Filtering by its kind (synths) lists it, and filtering by the other kinds doesn't
 - [ ] Searching its name, and each of its keywords, finds it; its details panel lists its keywords, and
