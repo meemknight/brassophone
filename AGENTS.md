@@ -2,7 +2,7 @@
 
 This repository holds Brassophone (`brassophone`). The machine is at the repository root.
 Read README.md and use the [Open-XY SDK](https://github.com/etcetc000/open-xy)
-on `staging`, normally checked out beside this repository as `../open-xy`.
+at the SDK 2 revision in `.github/workflows/machine.yml`, normally checked out beside this repository as `../open-xy`.
 Adjust that path if the user already has the SDK elsewhere.
 
 1. Read the [machine API](https://github.com/etcetc000/open-xy/blob/staging/docs/api.md),
@@ -30,7 +30,7 @@ Adjust that path if the user already has the SDK elsewhere.
    or call graphics.
    For a colorful synth, offer a developer-authored grayscale variant following
    [grayscale artwork](https://github.com/etcetc000/open-xy/blob/staging/docs/display.md#grayscale-artwork).
-   Declare SDK 1.5 and `"graphics": {"grayscale": "panel.grayscale.svg.fragment"}`
+   Keep SDK ^2.0 and `"graphics": {"grayscale": "panel.grayscale.svg.fragment"}`
    in machine.json. Start from a copy of the original artwork; preserve bound
    node/text/palette IDs, types, origins, fill/none behavior and mutable-path
    topology. Author the grayscale fills, strokes, text and every animation
@@ -77,7 +77,10 @@ Adjust that path if the user already has the SDK elsewhere.
    the exact pinned commit, with both average and peak CPU. Run `sdk.py profile report`
    and copy the complete `cpu` member from `catalog-cpu.json` into the entry;
    do not leave this as a suggested follow-up. A new machine revision needs a new measurement.
-   The catalog PR targets `staging` and changes only `catalog/machines.json`.
+   For SDK 2 on staging change only `catalog/machines/brassophone.json`.
+   Follow the target branch's catalog guide once SDK 2 is released.
+   Keep the OP-XY port maintainer in the catalog and credit nick (nvmsocool)
+   in the builder title and showcase description in machine.json.
 
 Keep generated outputs outside this repository. Firmware, stock content and
 firmware-containing packages must stay outside every checkout, even ignored

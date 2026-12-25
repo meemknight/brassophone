@@ -29,7 +29,7 @@ Record the SDK commit and firmware used for each full pass.
 ## Its page and controls
 
 - [ ] Start, Sweep, Vibrato and Rate through their whole range, both directions: the sound follows, with no clicks, jumps or
-      silence at the ends; the value shown reads in its unit (Hz, ms, %, a name)
+      silence at the ends; each stock caption runs from 00 to 99
 - [ ] Fast turns: the value keeps up, no flicker or slowdown
 - [ ] The page while playing and while stopped, and after leaving it and coming back: nothing stale,
       missing or drawn twice
@@ -81,6 +81,8 @@ Then play scene 1.
 
 - [ ] Shift + track key lists presets: Brassophone's are listed where they belong, and choosing one sets its
       values
+- [ ] Load a project and a preset saved with the SDK 1 port. Confirm Start, Sweep, Vibrato and Rate
+      retain their values and that the sound and animation match.
 - [ ] Save the track's sound as a preset, change it, load the preset: the saved values come back
 - [ ] A stock preset loaded on a track holding Brassophone (and the reverse) gives what it says, with no stray
       values
@@ -120,7 +122,9 @@ Unmute it everywhere.
 Once the machine's catalog entry is merged and released (the beta site from `staging`, open-xy.com from
 `main`; see [submitting a machine](https://github.com/etcetc000/open-xy/blob/staging/docs/catalog.md#submit-a-machine)):
 
-- [ ] The machine list shows Brassophone as Community, with its name, maintainer and description
+- [ ] The builder lists **Brassophone (nvmsocool)** as Community and shows **Brassophone** as its device name.
+- [ ] The public card credits **nick (nvmsocool)** in its description. Check the separate maintainer link.
+- [ ] A builder install includes all 16 files in `content/presets/brassophone/`. Load each one on the device.
 - [ ] Filtering by its kind (synths) lists it, and filtering by the other kinds doesn't
 - [ ] Searching its name, and each of its keywords, finds it; its details panel lists its keywords, and
       clicking one lists it among that keyword's machines

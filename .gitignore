@@ -1,6 +1,7 @@
 # Generated outputs belong outside the machine repository.
 __pycache__/
 .venv/
+.opxy/
 node_modules/
 *.pyc
 *.o

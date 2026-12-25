@@ -19,7 +19,7 @@ color-only version is `brass-handmade-grayscale.svg`.
 - **Sweep**: brightness rise during each note's attack.
 - **Vibrato**: pitch modulation depth, up to roughly 90 cents, on a squared curve.
 - **Rate**: vibrato speed, 0–32 Hz on a squared curve. The header displays its
-  normalized position from 0 to 100.
+  normalized position from 00 to 99.
 
 The synth API does not expose the track's per-voice amplitude envelope, velocity,
 or note-off to the oscillator. Consequently this port uses a fixed 120 ms
@@ -37,7 +37,9 @@ Horn Swell, Lazy Lead, Muted Horn, Reed Organ, Soft Keys and Tuba. Their four
 engine controls are translated from the OP-1 settings; Start is reversed to
 match this port's clockwise-brightens control. The OP-XY also includes the
 initial sound and the three additional Soft Horn, Bright and Flutter presets.
-All 16 appear in the browser and are installed as device presets.
+The SDK workbench offers all 16 sounds. The Open-XY website's playable
+showcase starts at the default sound. Selecting Brassophone for a build
+includes all 16 files under `content/presets/brassophone/` on the OP-XY.
 
 Each device preset uses the SDK's stock defaults for envelope, filter, effects,
 LFO, octave and other OP-XY settings, with pitch-bend range and velocity
@@ -52,10 +54,13 @@ with `python tests/check_presets.py ../open-xy`.
 
 ## Try it
 
-With Open-XY checked out as a sibling:
+Use [Open-XY SDK 2](https://github.com/etcetc000/open-xy/tree/a77247ab0a5bfff934ecf32e180072799e126f76)
+as a sibling checkout named `open-xy`. The machine keeps its original
+`brassophone` ID and the same four saved control slots as the SDK 1 port.
 
 ```sh
 python ../open-xy/sdk.py test --machine .
+python tests/check_presets.py ../open-xy
 python ../open-xy/sdk.py preview --machine . --out ../open-xy/local/brassophone-preview-001
 python ../open-xy/tools/serve_harness.py --preview ../open-xy/local/brassophone-preview-001
 ```

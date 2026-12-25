@@ -1,6 +1,7 @@
 // Adapted from Brassophone by nick (nvmsocool), copyright 2026.
 // GPL-3.0-or-later; see LICENSE and UPSTREAM-NOTICE.
 #include "core.h"
+#include <opxy_generated/brassophone/parameters.hpp>
 #include "warp_table.h"
 #include "sine_table.h"
 namespace brassophone {
@@ -23,7 +24,11 @@ inline void start(Voice& v, Shared&, u32) { v = {}; }
 inline void initialize(Voice& v, Shared& s, u32 owner) { start(v,s,owner); }
 inline void destroy(Voice&, Shared&, u32) {}
 inline void render(Voice& v, Shared&, u32, opxy::Output out, opxy::Parameters p, opxy::Pitch pitch) {
-    const i32 a=p[0]>>16, width=p[1]>>16, depth=p[2]>>16, rate=p[3]>>16;
+    const params::Values controls{p};
+    const i32 a = controls.start().toQ31() >> 16;
+    const i32 width = controls.sweep().toQ31() >> 16;
+    const i32 depth = controls.vibrato().toQ31() >> 16;
+    const i32 rate = controls.rate().toQ31() >> 16;
     // The start control increases brightness, reversing the original OP-1 knob.
     const i32 target=mul(a,32767-width);
     if (!v.initialized) { v.start=target; v.sweep=width; v.initialized=1; }

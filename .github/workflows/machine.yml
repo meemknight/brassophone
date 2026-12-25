@@ -6,8 +6,8 @@ on:
 permissions:
   contents: read
 env:
-  # Development follows staging; pin a compatible SDK commit for a release.
-  OPEN_XY_REF: staging
+  # SDK 2, the revision used to verify this port.
+  OPEN_XY_REF: a77247ab0a5bfff934ecf32e180072799e126f76
 jobs:
   machine:
     runs-on: ubuntu-latest

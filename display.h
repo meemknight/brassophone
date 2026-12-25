@@ -1,6 +1,7 @@
 #pragma once
-#include <opxy/draw.hpp>
+#include <opxy/ui/Drawing.hpp>
+#include <opxy/ui/MachineScreen.hpp>
+#include <opxy_generated/brassophone/parameters.hpp>
 namespace brassophone {
-using Frame = opxy::draw::AffineFrame<0, 0, 63, 0, 1>;
 struct DisplayState { opxy::u32 spinner, vibrato; };
 }

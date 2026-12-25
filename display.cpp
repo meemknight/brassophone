@@ -13,20 +13,20 @@ inline Matrix around(i32 x, i32 y, i32 angle) {
         y - floor_q10(t.sin*x + t.cos*y)};
     return m;
 }
-inline void set(Frame& frame, u32 n, Matrix m) { affine(frame,n,m,0,keep); }
+inline void set(Frame& frame, u32 n, Matrix m) { affine(frame,n,m); }
 }
 inline void display_reset(DisplayState& state) { state.spinner=state.vibrato=0; }
-inline void display(DisplayState& state, const opxy::draw::Input& input, Frame& frame) {
+inline void display(DisplayState& state, const opxy::SynthScreenInput& input, Frame& frame) {
     using namespace opxy;
     using namespace opxy::draw;
-    const i32 start=knob(input.parameters[0]);
-    const i32 sweep=knob(input.parameters[1]);
-    const i32 depth=knob(input.parameters[2]);
-    const i32 rate=knob(input.parameters[3]);
-    const i32 elapsed=clamp(input.elapsed,0,102);
+    const i32 start=knob(input.position(0));
+    const i32 sweep=knob(input.position(1));
+    const i32 depth=knob(input.position(2));
+    const i32 rate=knob(input.position(3));
+    const i32 elapsed=clamp(input.elapsed(),0,102);
     // Original advances the spinner at rate*dt/512 and the balloon's
     // vibrato at rate*dt/256, in 8192ths of a turn; elapsed is Q10 seconds.
-    if (!input.reduced_motion) {
+    if (!input.reducedMotion()) {
         const u32 step=static_cast<u32>(((rate*elapsed)>>10)*55/64);
         state.spinner=(state.spinner+step)%3600;
         if (depth) state.vibrato=(state.vibrato+step*2)%3600;
@@ -41,7 +41,7 @@ inline void display(DisplayState& state, const opxy::draw::Input& input, Frame& 
     const Matrix spinner=around(208210,97331,static_cast<i32>(state.spinner)); // 203.33, 95.05
     for(u32 i=6;i<10;++i) set(frame,i,spinner);
     i32 scale=256+depth*768/32767;
-    if(depth && !input.reduced_motion) scale+=sine(static_cast<i32>(state.vibrato))*102/1024;
+    if(depth && !input.reducedMotion()) scale+=sine(static_cast<i32>(state.vibrato))*102/1024;
     const i32 bx=92805, by=116890; // 90.63, 114.15
     const Matrix balloon={scale,0,0,scale,bx-floor_q10(scale*bx),by-floor_q10(scale*by)};
     set(frame,10,balloon);

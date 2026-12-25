@@ -49,7 +49,7 @@ def main():
     for name in CUSTOM:
         records[name.lower().replace(" ", "-")] = [q15(previews[name][control]) for control in CONTROLS]
     if len(records) != 16:
-        raise ValueError("Preset names must be unique and fit the 16-file limit")
+        raise ValueError("Expected 16 unique Brassophone presets")
     for name, words in records.items():
         (output / (name + ".json")).write_text(json.dumps(document(template, words), indent=2) + "\n", encoding="utf-8")
     definition["presets"] = previews
